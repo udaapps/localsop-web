@@ -79,8 +79,11 @@ export default function Home() {
           {/*
           <video
             src="/demo.mp4"
-            controls
+            autoPlay
+            muted
+            loop
             playsInline
+            controls
             className="w-full rounded-xl border border-slate-800"
           />
           */}
