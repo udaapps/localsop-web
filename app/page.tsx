@@ -75,8 +75,6 @@ export default function Home() {
             <span>Pre-Capture DOM Auto-Blur in Action</span>
           </div>
 
-          {/* Demo video record කළාම public/demo.mp4 දාලා පහළ video tag එක uncomment කරලා placeholder div එක අයින් කරන්න */}
-          {/*
           <video
             src="/demo.mp4"
             autoPlay
@@ -86,15 +84,6 @@ export default function Home() {
             controls
             className="w-full rounded-xl border border-slate-800"
           />
-          */}
-          <div className="aspect-video w-full rounded-xl bg-slate-950 border border-dashed border-slate-700 flex flex-col items-center justify-center p-6 text-center">
-            <p className="text-sm font-semibold text-slate-200">
-              60-Second Airplane-Mode Demo Video
-            </p>
-            <p className="text-xs text-slate-400 mt-1 max-w-md">
-              Shows live CRM clicks automatically blurring emails, API keys, and billing totals in the DOM before capture with 0 outbound network requests.
-            </p>
-          </div>
         </div>
       </section>
 
